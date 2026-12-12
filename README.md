@@ -1,6 +1,6 @@
 # Advanced MIS Projects
 
-Ten Excel case studies using synthetic data. Each project has a workbook, a guide and CSV exports, with **124 CSV files** across the collection. The CSV count includes data dictionaries, KPI definitions and rollups as well as input tables. It is not a count of independent datasets.
+Ten Excel case studies using synthetic data. Each project has a workbook, a guide and CSV exports. The **124 CSV exports** across the collection include input tables, data dictionaries, KPI definitions and prepared rollups; they are not 124 separate datasets.
 
 ## Project index and Excel techniques
 
@@ -17,7 +17,7 @@ Ten Excel case studies using synthetic data. Each project has a workbook, a guid
 | 19 | [Setu Freight Solutions — Road freight and fleet operations](./19-logistics-fleet-mis/) | Shipments, fleet trips, fuel and delivery activity | Uses `SUMIFS` to total fleet measures for selected months and regions; `SUM` totals the unfiltered set. |
 | 20 | [Triveni Connect — Telecom subscribers, billing and service operations](./20-telecom-analytics-mis/) | Subscribers, usage, billing, receipts and support activity | Uses `SUMIFS` to filter subscriber trends by month and region; `IFERROR` supplies a dashboard fallback. |
 
-Across these workbooks, `SUMIF` applies one condition, while `SUMIFS` combines conditions such as month and region. Where present, `IF` switches between an all-region view and a region filter, and `IFERROR` gives a fallback for undefined ratios or other dashboard errors. These dashboards generally read prepared monthly rollups. The table describes the formulas in the supplied files, not how every CSV was originally generated.
+Across these workbooks, `SUMIF` applies one condition, while `SUMIFS` combines conditions such as month and region. Where present, `IF` switches between an all-region view and a region filter, and `IFERROR` gives a fallback for undefined ratios or other dashboard errors. These formula-driven dashboards read prepared monthly rollups. The workbook and CSVs are snapshots; editing a CSV does not refresh the workbook.
 
 ## Selected dashboard screenshots
 
@@ -29,4 +29,4 @@ Across these workbooks, `SUMIF` applies one condition, while `SUMIFS` combines c
 
 ![Manufacturing plant operations dashboard](./17-manufacturing-production-mis/screenshots/plant-operations.png)
 
-The screenshots show synthetic data from the supplied workbooks. Desktop Excel refresh and interactive behavior were not independently tested for this release.
+The screenshots show synthetic data from the workbooks. I haven’t verified interactive behavior in desktop Excel.

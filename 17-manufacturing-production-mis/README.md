@@ -1,21 +1,22 @@
 # Kavach Components — Automotive component production
 
-Synthetic Excel 365 portfolio project, FY2025. 35,555 combined source rows across 10 tables, 3 dashboards, 18 KPIs.
+This case study uses synthetic business data for FY2025. The 10 source tables contain 35,555 rows in total.
 
-## Use
-Open the XLSX and choose a region in B3 on each dashboard. Formulas update from the compact Monthly_Rollup sheet. All monetary amounts in INR.
+## Open the workbook
 
-## Refresh
-Raw_Data and Cleaned_Data are identical because generation is clean; no fabricated cleaning steps. From `data/`, run `python refresh_rollup.py Cleaned_Data` after updating CSVs. Replace all 48 rows of Monthly_Rollup with the resulting CSV (keep header/order), and update raw workbook tables if needed. Excel source edits alone do not update the rollup.
+Open the workbook in Excel 365. Use the region selector in cell B3 on each of the three dashboards. Together they cover 18 KPIs. All monetary figures are in INR.
+
+The dashboards read a prepared monthly rollup from the `Monthly_Rollup` sheet. The workbook and CSV files are snapshots; editing the CSVs or workbook source tabs does not rebuild the rollup.
+
+I haven’t verified interactive behaviour in desktop Excel. These workbooks do not use native PivotTables, Power Query, Power Pivot or DAX.
 
 ## Business assumptions
-Run-level sampled production reporting, not an exhaustive machine calendar; OEE uses planned minutes, actual running minutes and ideal cycle rates. Conversion cost excludes material and maintenance. Maintenance records are linked to runs.
 
-No real people or companies. No native PivotTables, Power Query, Power Pivot or DAX; formula-driven reports and charts are the working alternative. Desktop Excel not tested.
+Run-level sampled production reporting, not an exhaustive machine calendar; OEE uses planned minutes, actual running minutes and ideal cycle rates. Conversion cost excludes material and maintenance. Maintenance records are linked to runs.
 
 ## Business insights
 
-All regions, FY2025. Synthetic observations, not real company results.
+All regions, FY2025. These figures are based on synthetic data.
 
 - Plant Operations / Production runs: 7,200
 - Plant Operations / Target units: 5,292,576
@@ -30,33 +31,21 @@ All regions, FY2025. Synthetic observations, not real company results.
 - Quality and Efficiency / Reject rate: 2.4%
 - Quality and Efficiency / Downtime hours: 4,430.50
 - Cost and Maintenance / Material consumed kg: 3,798,231.93
-- Cost and Maintenance / Material cost: ₹90,293,986.89
-- Cost and Maintenance / Conversion cost: ₹361,336,239.00
+- Cost and Maintenance / Material cost: ₹9,02,93,986.89
+- Cost and Maintenance / Conversion cost: ₹36,13,36,239.00
 - Cost and Maintenance / Cost per good unit: ₹109.53
-- Cost and Maintenance / Maintenance cost: ₹10,327,830.00
+- Cost and Maintenance / Maintenance cost: ₹1,03,27,830.00
 - Cost and Maintenance / Breakdown events: 1,306
 
-Action: Investigate downtime and reject trends; prioritize low OEE plants and cost per unit.
+What I’d check next: Investigate downtime and reject trends; prioritize low OEE plants and cost per unit.
 
 ## Project files
 
 - [Excel workbook](07_Manufacturing_Production_MIS.xlsx)
-- [Source data and existing refresh utilities](data/)
-
-## Verification scope
-
-Supplied refresh script reran successfully; output matches supplied rollup. The original workbook and its dashboards were retained. This is a snapshot-based MIS, not native automatic Excel refresh. Identical raw/cleaned CSVs have been deduplicated. Existing refresh scripts are retained only to support the original workflow.
-
-## Final formatting and refresh files
-
-Cell fonts use Arial; larger dashboard KPI text is preserved for legibility. Freeze panes have been removed. Existing dashboard logic, charts and rollup values are unchanged. The existing Python refresh utility is provided separately in the optional refresh-tools archive, not in this portfolio folder. To use it, extract it back into this project’s `data/` folder. Without it, this is a snapshot and does not automatically rebuild the rollup from edited source tables. No fresh end-to-end Excel Desktop validation was performed.
+- [Synthetic CSVs, data dictionary and KPI definitions](data/)
 
 ## Dashboard screenshots
 
 ![Plant operations dashboard](./screenshots/plant-operations.png)
 
 ![Quality and efficiency dashboard](./screenshots/quality-and-efficiency.png)
-
-These screenshots are from the supplied workbook and use synthetic data.
-
-Excel desktop refresh and interactive functionality were not independently tested for this publication. The workbook and CSVs are supplied unchanged.

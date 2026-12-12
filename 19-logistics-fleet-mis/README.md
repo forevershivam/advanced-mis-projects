@@ -1,4 +1,4 @@
-# Setu Freight Solutions — Road freight and fleet operations
+# Road Freight & Fleet Operations MIS
 
 This case study uses synthetic business data for FY2025. The 10 source tables contain 31,648 rows in total.
 

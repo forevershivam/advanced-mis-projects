@@ -1,4 +1,4 @@
-# Pravah Business Services — Workforce & payroll operations
+# Workforce & Payroll MIS
 
 This case study uses synthetic business data for FY2025. The 9 source tables contain 31,003 rows in total.
 

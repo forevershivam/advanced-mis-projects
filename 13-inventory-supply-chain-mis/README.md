@@ -1,4 +1,4 @@
-# Nexora Electronics — Electronics inventory & procurement
+# Inventory & Procurement MIS
 
 This case study uses synthetic business data for FY2025. The 10 source tables contain 30,255 rows in total.
 

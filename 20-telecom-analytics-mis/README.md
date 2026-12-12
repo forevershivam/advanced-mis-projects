@@ -1,4 +1,4 @@
-# Triveni Connect — Telecom subscribers, billing and service operations
+# Telecom Analytics MIS
 
 This case study uses synthetic business data for FY2025. The 9 source tables contain 35,760 rows in total.
 

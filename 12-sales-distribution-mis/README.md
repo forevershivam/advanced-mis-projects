@@ -1,4 +1,4 @@
-# Vistara Consumer Products — FMCG sales & distribution
+# FMCG Sales & Distribution MIS
 
 This case study uses synthetic business data for FY2025. The 9 source tables contain 31,013 rows in total.
 

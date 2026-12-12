@@ -1,4 +1,4 @@
-# Aarvika Industrial Services — Corporate finance and FP&A
+# Financial Performance MIS
 
 This case study uses synthetic business data for FY2025. The 9 source tables contain 26,331 rows in total.
 

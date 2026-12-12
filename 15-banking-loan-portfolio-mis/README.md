@@ -1,4 +1,4 @@
-# Saarthi Retail Bank — Retail lending & collections
+# Retail Lending & Collections MIS
 
 This case study uses synthetic business data for FY2025. The 8 source tables contain 39,492 rows in total.
 

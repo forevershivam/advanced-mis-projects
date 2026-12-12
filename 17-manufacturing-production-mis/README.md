@@ -1,4 +1,4 @@
-# Kavach Components — Automotive component production
+# Manufacturing Production MIS
 
 This case study uses synthetic business data for FY2025. The 10 source tables contain 35,555 rows in total.
 

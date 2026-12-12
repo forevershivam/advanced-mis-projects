@@ -1,4 +1,4 @@
-# Aarohan Health — Hospital Management MIS
+# Hospital Management MIS
 
 This case study uses synthetic hospital records for January–December 2025. The nine source tables contain 34,108 rows.
 

@@ -1,4 +1,4 @@
-# CartVed Marketplace — Marketplace fulfilment and customer operations
+# E-commerce Operations MIS
 
 This case study uses synthetic business data for FY2025. The 11 source tables contain 39,991 rows in total.
 

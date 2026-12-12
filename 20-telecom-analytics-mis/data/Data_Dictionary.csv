@@ -1,0 +1,38 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Plans,Plan_ID,str,P00,Plan ID,5
+Plans,Monthly_Fee_INR,int,199,Monthly Fee INR,5
+Plans,Included_GB,int,24,Included GB,5
+Plans,Included_Minutes,int,600,Included Minutes,5
+Network_Sites,Site_ID,str,S000,Site ID,80
+Network_Sites,Region,str,North,Region,80
+Subscribers,Subscriber_ID,str,C00000,Subscriber ID,1050
+Subscribers,Site_ID,str,S020,Site ID,1050
+Subscribers,Plan_ID,str,P03,Plan ID,1050
+Subscribers,Join_Date,str,2024-12-01,Join Date,1050
+Subscribers,Exit_Date,str,2025-06-30,Exit Date,1050
+Bills,Bill_ID,str,B0000001,Bill ID,10825
+Bills,Subscriber_ID,str,C00000,Subscriber ID,10825
+Bills,Month,str,2025-01,Month,10825
+Bills,Base_Fee_INR,int,599,Base Fee INR,10825
+Bills,Overage_INR,int,0,Overage INR,10825
+Bills,Bill_INR,int,599,Bill INR,10825
+Usage,Usage_ID,str,U0000001,Usage ID,10825
+Usage,Bill_ID,str,B0000001,Bill ID,10825
+Usage,Data_GB,float,46.99,Data GB,10825
+Usage,Voice_Minutes,int,1620,Voice Minutes,10825
+Payments,Payment_ID,str,P0000001,Payment ID,10596
+Payments,Bill_ID,str,B0000001,Bill ID,10596
+Payments,Date,str,2025-01-22,Date,10596
+Payments,Paid_INR,float,299.5,Paid INR,10596
+Tickets,Ticket_ID,str,T0000001,Ticket ID,1415
+Tickets,Bill_ID,str,B0000001,Bill ID,1415
+Tickets,Type,str,Network,Type,1415
+Tickets,Status,str,Resolved,Status,1415
+Tickets,Resolution_Hours,int,40,Resolution Hours,1415
+Site_Availability,Event_ID,str,E00000,Event ID,960
+Site_Availability,Site_ID,str,S000,Site ID,960
+Site_Availability,Month,str,2025-01,Month,960
+Site_Availability,Scheduled_Minutes,int,44640,Scheduled Minutes,960
+Site_Availability,Down_Minutes,int,9,Down Minutes,960

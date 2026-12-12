@@ -1,0 +1,40 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Plants,Plant_ID,str,PL00,Plant ID,8
+Plants,Region,str,North,Region,8
+Plants,Plant_Name,str,Plant 00,Plant Name,8
+Machines,Machine_ID,str,M000,Machine ID,96
+Machines,Plant_ID,str,PL00,Plant ID,96
+Machines,Ideal_Units_Per_Hour,int,91,Ideal Units Per Hour,96
+Products,SKU,str,SKU000,SKU,120
+Products,Product_Name,str,Component 000,Product Name,120
+Products,Std_Conversion_INR,int,69,Std Conversion INR,120
+Materials,Material_ID,str,RM000,Material ID,48
+Materials,Cost_Per_Kg_INR,int,14,Cost Per Kg INR,48
+Production_Runs,Run_ID,str,RUN00000,Run ID,7200
+Production_Runs,Date,str,2025-01-26,Date,7200
+Production_Runs,Machine_ID,str,M060,Machine ID,7200
+Production_Runs,SKU,str,SKU101,SKU,7200
+Production_Runs,Planned_Minutes,int,480,Planned Minutes,7200
+Production_Runs,Target_Units,int,840,Target Units,7200
+Production_Runs,Output_Units,int,613,Output Units,7200
+Production_Runs,Conversion_Cost_INR,int,80731,Conversion Cost INR,7200
+Material_Usage,Usage_ID,str,U000000,Usage ID,14400
+Material_Usage,Run_ID,str,RUN00000,Run ID,14400
+Material_Usage,Material_ID,str,RM028,Material ID,14400
+Material_Usage,Kg,float,136.66,Kg,14400
+Material_Usage,Cost_INR,float,3416.5,Cost INR,14400
+Quality_Checks,Inspection_ID,str,Q00000,Inspection ID,7200
+Quality_Checks,Run_ID,str,RUN00000,Run ID,7200
+Quality_Checks,Inspected_Units,int,613,Inspected Units,7200
+Quality_Checks,Good_Units,int,607,Good Units,7200
+Quality_Checks,Reject_Units,int,6,Reject Units,7200
+Downtime,Event_ID,str,D00000,Event ID,5374
+Downtime,Run_ID,str,RUN00000,Run ID,5374
+Downtime,Downtime_Minutes,int,60,Downtime Minutes,5374
+Downtime,Reason,str,Tool change,Reason,5374
+Maintenance,Work_Order_ID,str,WO00014,Work Order ID,1105
+Maintenance,Run_ID,str,RUN00014,Run ID,1105
+Maintenance,Date,str,2025-03-06,Date,1105
+Maintenance,Maintenance_Cost_INR,int,4896,Maintenance Cost INR,1105

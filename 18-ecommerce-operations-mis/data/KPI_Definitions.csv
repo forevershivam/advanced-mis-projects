@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Marketplace Sales,Orders placed,Orders,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Marketplace Sales,Fulfilled orders,Fulfilled,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Marketplace Sales,Cancellation rate,Cancelled/Orders,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Marketplace Sales,Fulfilled GMV after discounts,Paid,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Marketplace Sales,Net GMV after refunds,Paid-Refund,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Marketplace Sales,Average order value,Paid/Fulfilled,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,Deliveries,Deliveries,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,On-time delivery,OnTime/Deliveries,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,Average delivery days,DeliveryDays/Deliveries,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,Order return rate,Returns/Fulfilled,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,Support resolution rate,Resolved/Tickets,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery and Support,Average resolution hours,ResolutionHours/Resolved,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,First observed buyers,FirstBuyers,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,Repeat orders,RepeatOrders,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,Repeat order rate,RepeatOrders/Fulfilled,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,Marketing spend,Marketing,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,Spend per first observed buyer,Marketing/FirstBuyers,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Customers and Economics,Platform contribution proxy,Commission-Shipping-Marketing,money,Annual sum except LAST_ = December; denominator 0 returns 0

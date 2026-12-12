@@ -1,0 +1,45 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Sales_Reps,Rep_ID,str,REP000,Rep ID,80
+Sales_Reps,Region,str,North,Region,80
+Sales_Reps,Rep_Name,str,Executive 000,Rep Name,80
+Distributors,Distributor_ID,str,D000,Distributor ID,120
+Distributors,Region,str,North,Region,120
+Distributors,Distributor_Name,str,Distributor 000,Distributor Name,120
+Distributors,Credit_Days,int,30,Credit Days,120
+Outlets,Outlet_ID,str,O0000,Outlet ID,1200
+Outlets,Distributor_ID,str,D000,Distributor ID,1200
+Outlets,Channel,str,Kirana,Channel,1200
+Outlets,Outlet_Name,str,Outlet 0000,Outlet Name,1200
+Products,SKU,str,SKU0000,SKU,240
+Products,Category,str,Beverages,Category,240
+Products,Product_Name,str,Beverages Pack 000,Product Name,240
+Products,List_Price_INR,int,387,List Price INR,240
+Products,Unit_Cost_INR,float,228.57,Unit Cost INR,240
+Targets,Month,str,2025-01,Month,48
+Targets,Region,str,North,Region,48
+Targets,Sales_Target_INR,int,2351481,Sales Target INR,48
+Invoices,Invoice_ID,str,INV000000,Invoice ID,14400
+Invoices,Invoice_Date,str,2025-01-18,Invoice Date,14400
+Invoices,Outlet_ID,str,O0952,Outlet ID,14400
+Invoices,Rep_ID,str,REP012,Rep ID,14400
+Invoices,SKU,str,SKU0022,SKU,14400
+Invoices,Units,int,26,Units,14400
+Invoices,Unit_Price_INR,int,541,Unit Price INR,14400
+Invoices,Gross_INR,int,14066,Gross INR,14400
+Invoices,Discount_INR,int,0,Discount INR,14400
+Invoices,Invoice_Net_INR,int,14066,Invoice Net INR,14400
+Invoices,COGS_INR,float,8592.22,COGS INR,14400
+Returns,Return_ID,str,RT000006,Return ID,1109
+Returns,Invoice_ID,str,INV000006,Invoice ID,1109
+Returns,Return_Date,str,2025-07-15,Return Date,1109
+Returns,Return_Units,int,3,Return Units,1109
+Returns,Credit_Note_INR,float,1108.8,Credit Note INR,1109
+Returns,Returned_Cost_INR,float,629.55,Returned Cost INR,1109
+Returns,Reason,str,Wrong item,Reason,1109
+Receipts,Receipt_ID,str,RC000000,Receipt ID,13812
+Receipts,Invoice_ID,str,INV000000,Invoice ID,13812
+Receipts,Receipt_Date,str,2025-02-23,Receipt Date,13812
+Receipts,Receipt_INR,float,14066.0,Receipt INR,13812
+Receipts,Days_From_Invoice,int,36,Days From Invoice,13812

@@ -1,0 +1,9 @@
+﻿Account_ID,Account_Name,PL_Class
+REV,Revenue,Revenue
+MAT,Materials,COGS
+LAB,Direct labour,COGS
+SAL,Payroll,Opex
+RENT,Rent,Opex
+MKT,Marketing,Opex
+IT,IT services,Opex
+UTIL,Utilities,Opex

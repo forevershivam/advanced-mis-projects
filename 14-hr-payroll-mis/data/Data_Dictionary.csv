@@ -1,0 +1,49 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Office_City,str,Delhi,Office City,4
+Departments,Department_ID,str,DEP00,Department ID,12
+Departments,Department_Name,str,Sales,Department Name,12
+Grades,Grade_ID,str,G1,Grade ID,6
+Grades,Monthly_Basic_INR,int,18000,Monthly Basic INR,6
+Employees,Employee_ID,str,EMP00000,Employee ID,1000
+Employees,Region,str,North,Region,1000
+Employees,Department_ID,str,DEP10,Department ID,1000
+Employees,Grade_ID,str,G5,Grade ID,1000
+Employees,Hire_Date,str,2024-01-01,Hire Date,1000
+Employees,Exit_Date,str,2025-04-30,Exit Date,1000
+Employees,Contract_Basic_INR,int,65000,Contract Basic INR,1000
+Attendance,Employee_ID,str,EMP00000,Employee ID,10592
+Attendance,Month,str,2025-01,Month,10592
+Attendance,Scheduled_Days,int,23,Scheduled Days,10592
+Attendance,Worked_Days,int,23,Worked Days,10592
+Attendance,Paid_Leave_Days,int,0,Paid Leave Days,10592
+Attendance,Unpaid_Absence_Days,int,0,Unpaid Absence Days,10592
+Attendance,Overtime_Hours,int,4,Overtime Hours,10592
+Payroll,Employee_ID,str,EMP00000,Employee ID,10592
+Payroll,Month,str,2025-01,Month,10592
+Payroll,Earned_Basic_INR,float,65000.0,Earned Basic INR,10592
+Payroll,Allowance_INR,float,29250.0,Allowance INR,10592
+Payroll,Overtime_Pay_INR,float,2215.91,Overtime Pay INR,10592
+Payroll,Gross_INR,float,96465.91,Gross INR,10592
+Payroll,Employee_PF_INR,float,7800.0,Employee PF INR,10592
+Payroll,Illustrative_Tax_INR,float,5317.27,Illustrative Tax INR,10592
+Payroll,Deduction_INR,float,13117.27,Deduction INR,10592
+Payroll,Net_Pay_INR,float,83348.64,Net Pay INR,10592
+Payroll,Employer_PF_INR,float,7800.0,Employer PF INR,10592
+Payroll,Employer_Cost_INR,float,104265.91,Employer Cost INR,10592
+Leaves,Leave_ID,str,LV0000002,Leave ID,6862
+Leaves,Employee_ID,str,EMP00000,Employee ID,6862
+Leaves,Month,str,2025-02,Month,6862
+Leaves,Days,int,4,Days,6862
+Leaves,Leave_Type,str,Earned,Leave Type,6862
+Performance,Employee_ID,str,EMP00000,Employee ID,1775
+Performance,Month,str,2025-06,Month,1775
+Performance,Rating_1_to_5,int,2,Rating 1 to 5,1775
+Performance,Target_Achievement_Pct,int,102,Target Achievement Pct,1775
+Recruitment,Requisition_ID,str,REQ00840,Requisition ID,160
+Recruitment,Employee_ID,str,EMP00840,Employee ID,160
+Recruitment,Region,str,North,Region,160
+Recruitment,Department_ID,str,DEP01,Department ID,160
+Recruitment,Hire_Date,str,2025-11-01,Hire Date,160
+Recruitment,Time_to_Fill_Days,int,25,Time to Fill Days,160
+Recruitment,Recruiting_Cost_INR,int,29195,Recruiting Cost INR,160

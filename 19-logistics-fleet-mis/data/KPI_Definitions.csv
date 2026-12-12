@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Fleet Performance,Trips,Trips,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Fleet Performance,Total kilometres,Km,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Fleet Performance,Loaded kilometres,LoadedKm,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Fleet Performance,Empty kilometre rate,EmptyKm/Km,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Fleet Performance,Load utilisation,Tonnes/Capacity,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Fleet Performance,Fuel efficiency km per litre,Km/FuelLitres,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,Shipments,Shipments,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,Tonnes moved,Tonnes,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,On-time delivery,OnTime/Shipments,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,Late shipments,Shipments-OnTime,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,Average delivery days,DeliveryDays/Shipments,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Delivery SLA,Shipments per trip,Shipments/Trips,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Freight revenue,Freight,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Fuel cost,FuelCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Direct trip cost,FuelCost+Toll+DriverCost+MaintenanceCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Cost per kilometre,(FuelCost+Toll+DriverCost+MaintenanceCost)/Km,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Direct contribution,Freight-FuelCost-Toll-DriverCost-MaintenanceCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Transport Economics,Maintenance downtime hours,Downtime,count,Annual sum except LAST_ = December; denominator 0 returns 0

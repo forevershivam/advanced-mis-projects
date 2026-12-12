@@ -1,0 +1,91 @@
+DoctorID,HospitalID,Department
+D001,H01,General Medicine
+D002,H01,General Medicine
+D003,H01,General Medicine
+D004,H01,General Medicine
+D005,H01,General Medicine
+D006,H01,Cardiology
+D007,H01,Cardiology
+D008,H01,Cardiology
+D009,H01,Cardiology
+D010,H01,Cardiology
+D011,H01,Orthopaedics
+D012,H01,Orthopaedics
+D013,H01,Orthopaedics
+D014,H01,Orthopaedics
+D015,H01,Orthopaedics
+D016,H01,Paediatrics
+D017,H01,Paediatrics
+D018,H01,Paediatrics
+D019,H01,Paediatrics
+D020,H01,Paediatrics
+D021,H01,Surgery
+D022,H01,Surgery
+D023,H01,Surgery
+D024,H01,Surgery
+D025,H01,Surgery
+D026,H01,Neurology
+D027,H01,Neurology
+D028,H01,Neurology
+D029,H01,Neurology
+D030,H01,Neurology
+D031,H02,General Medicine
+D032,H02,General Medicine
+D033,H02,General Medicine
+D034,H02,General Medicine
+D035,H02,General Medicine
+D036,H02,Cardiology
+D037,H02,Cardiology
+D038,H02,Cardiology
+D039,H02,Cardiology
+D040,H02,Cardiology
+D041,H02,Orthopaedics
+D042,H02,Orthopaedics
+D043,H02,Orthopaedics
+D044,H02,Orthopaedics
+D045,H02,Orthopaedics
+D046,H02,Paediatrics
+D047,H02,Paediatrics
+D048,H02,Paediatrics
+D049,H02,Paediatrics
+D050,H02,Paediatrics
+D051,H02,Surgery
+D052,H02,Surgery
+D053,H02,Surgery
+D054,H02,Surgery
+D055,H02,Surgery
+D056,H02,Neurology
+D057,H02,Neurology
+D058,H02,Neurology
+D059,H02,Neurology
+D060,H02,Neurology
+D061,H03,General Medicine
+D062,H03,General Medicine
+D063,H03,General Medicine
+D064,H03,General Medicine
+D065,H03,General Medicine
+D066,H03,Cardiology
+D067,H03,Cardiology
+D068,H03,Cardiology
+D069,H03,Cardiology
+D070,H03,Cardiology
+D071,H03,Orthopaedics
+D072,H03,Orthopaedics
+D073,H03,Orthopaedics
+D074,H03,Orthopaedics
+D075,H03,Orthopaedics
+D076,H03,Paediatrics
+D077,H03,Paediatrics
+D078,H03,Paediatrics
+D079,H03,Paediatrics
+D080,H03,Paediatrics
+D081,H03,Surgery
+D082,H03,Surgery
+D083,H03,Surgery
+D084,H03,Surgery
+D085,H03,Surgery
+D086,H03,Neurology
+D087,H03,Neurology
+D088,H03,Neurology
+D089,H03,Neurology
+D090,H03,Neurology

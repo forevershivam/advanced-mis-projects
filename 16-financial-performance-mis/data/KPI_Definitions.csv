@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+CFO Performance,Revenue,Revenue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+CFO Performance,Gross profit,Revenue-COGS,money,Annual sum except LAST_ = December; denominator 0 returns 0
+CFO Performance,Gross margin,(Revenue-COGS)/Revenue,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+CFO Performance,EBITDA,Revenue-COGS-Opex,money,Annual sum except LAST_ = December; denominator 0 returns 0
+CFO Performance,EBITDA margin,(Revenue-COGS-Opex)/Revenue,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+CFO Performance,Operating profit (EBIT),Revenue-COGS-Opex-Depreciation,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Budget revenue,BudgetRevenue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Revenue variance,Revenue-BudgetRevenue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Revenue attainment,Revenue/BudgetRevenue,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Operating cost,COGS+Opex,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Cost budget variance,BudgetCOGS+BudgetOpex-COGS-Opex,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Budget Control,Opex utilisation,Opex/BudgetOpex,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Customer receipts,Receipts,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Vendor payments,Payments,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Capex,Capex,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Closing cash,LAST_Cash,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Closing receivables,LAST_AR,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cash and Working Capital,Closing payables,LAST_AP,money,Annual sum except LAST_ = December; denominator 0 returns 0

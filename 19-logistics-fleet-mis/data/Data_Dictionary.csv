@@ -1,0 +1,42 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Hubs,Hub_ID,str,H00,Hub ID,24
+Hubs,Region,str,North,Region,24
+Hubs,Hub_Name,str,Hub 00,Hub Name,24
+Vehicles,Vehicle_ID,str,V0000,Vehicle ID,360
+Vehicles,Hub_ID,str,H00,Hub ID,360
+Vehicles,Capacity_Tonnes,int,10,Capacity Tonnes,360
+Drivers,Driver_ID,str,D0000,Driver ID,360
+Drivers,Hub_ID,str,H00,Hub ID,360
+Customers,Customer_ID,str,C0000,Customer ID,900
+Customers,Segment,str,Industrial,Segment,900
+Routes,Route_ID,str,R000,Route ID,120
+Routes,Origin_Hub_ID,str,H00,Origin Hub ID,120
+Routes,Destination_Hub_ID,str,H05,Destination Hub ID,120
+Routes,Loaded_Km,int,789,Loaded Km,120
+Trips,Trip_ID,str,T00000,Trip ID,7200
+Trips,Date,str,2025-01-19,Date,7200
+Trips,Route_ID,str,R084,Route ID,7200
+Trips,Vehicle_ID,str,V0348,Vehicle ID,7200
+Trips,Driver_ID,str,D0036,Driver ID,7200
+Trips,Loaded_Km,int,514,Loaded Km,7200
+Trips,Empty_Km,int,152,Empty Km,7200
+Trips,Total_Km,int,666,Total Km,7200
+Trips,Toll_INR,int,1017,Toll INR,7200
+Trips,Driver_Cost_INR,int,2052,Driver Cost INR,7200
+Shipments,Shipment_ID,str,S000000,Shipment ID,14400
+Shipments,Trip_ID,str,T00000,Trip ID,14400
+Shipments,Customer_ID,str,C0185,Customer ID,14400
+Shipments,Weight_Tonnes,float,3.43,Weight Tonnes,14400
+Shipments,Promised_Days,int,3,Promised Days,14400
+Shipments,Actual_Days,int,4,Actual Days,14400
+Shipments,Freight_INR,float,8344.82,Freight INR,14400
+Fuel,Fuel_ID,str,F00000,Fuel ID,7200
+Fuel,Trip_ID,str,T00000,Trip ID,7200
+Fuel,Litres,float,166.23,Litres,7200
+Fuel,Price_Per_Litre_INR,int,97,Price Per Litre INR,7200
+Maintenance,Work_Order_ID,str,M00009,Work Order ID,1080
+Maintenance,Trip_ID,str,T00009,Trip ID,1080
+Maintenance,Cost_INR,int,1650,Cost INR,1080
+Maintenance,Downtime_Hours,int,9,Downtime Hours,1080

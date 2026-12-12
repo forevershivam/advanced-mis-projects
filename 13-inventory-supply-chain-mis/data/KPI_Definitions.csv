@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Inventory Control,December closing book value,LAST_ClosingValue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Inventory Control,Average month-end inventory,ClosingValue/12,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Inventory Control,Inventory turnover,COGS/(ClosingValue/12),ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Inventory Control,December stockout SKUs,LAST_Stockouts,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Inventory Control,December below reorder,LAST_BelowReorder,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Inventory Control,December physical value,PhysicalValue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,Purchase orders,POs,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,Units ordered,Ordered,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,Units received,Received,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,Fill rate,Received/Ordered,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,On-time receipt rate,OnTime/POs,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Procurement,Purchase receipt cost,ReceiptCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Sales revenue,Revenue,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Gross profit,Revenue-COGS,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Gross margin,(Revenue-COGS)/Revenue,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Damage cost,DamageCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Audit accuracy,Accurate/AuditLines,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Sales and Audit,Audit shortage cost,0-VarianceCost,money,Annual sum except LAST_ = December; denominator 0 returns 0

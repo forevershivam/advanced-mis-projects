@@ -1,0 +1,32 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Business_Units,Unit_ID,str,U00,Unit ID,16
+Business_Units,Region,str,North,Region,16
+Business_Units,Unit_Name,str,Business unit 00,Unit Name,16
+Accounts,Account_ID,str,REV,Account ID,8
+Accounts,Account_Name,str,Revenue,Account Name,8
+Accounts,PL_Class,str,Revenue,PL Class,8
+Counterparties,Partner_ID,str,P0000,Partner ID,1000
+Counterparties,Type,str,Customer,Type,1000
+Budget,Unit_ID,str,U00,Unit ID,1536
+Budget,Month,str,2025-01,Month,1536
+Budget,Account_ID,str,REV,Account ID,1536
+Budget,Budget_INR,int,994754,Budget INR,1536
+Journal_Invoices,Journal_ID,str,J000000,Journal ID,12288
+Journal_Invoices,Date,str,2025-01-03,Date,12288
+Journal_Invoices,Unit_ID,str,U00,Unit ID,12288
+Journal_Invoices,Account_ID,str,REV,Account ID,12288
+Journal_Invoices,Partner_ID,str,P0531,Partner ID,12288
+Journal_Invoices,Amount_INR,float,105899.06,Amount INR,12288
+Settlements,Settlement_ID,str,S000000,Settlement ID,11311
+Settlements,Journal_ID,str,J000000,Journal ID,11311
+Settlements,Date,str,2025-02-12,Date,11311
+Settlements,Amount_INR,float,105899.06,Amount INR,11311
+Capital_Assets,Asset_ID,str,A00000,Asset ID,152
+Capital_Assets,Unit_ID,str,U00,Unit ID,152
+Capital_Assets,Purchase_Date,str,2025-01-24,Purchase Date,152
+Capital_Assets,Cost_INR,int,139000,Cost INR,152
+Capital_Assets,Life_Months,int,60,Life Months,152
+Opening_Cash,Unit_ID,str,U00,Unit ID,16
+Opening_Cash,Opening_Cash_INR,int,2000000,Opening Cash INR,16

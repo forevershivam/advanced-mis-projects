@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Workforce,December active payroll headcount,LAST_Headcount,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Workforce,Average monthly headcount,Headcount/12,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Workforce,New hires,Hires,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Workforce,Exits,Exits,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Workforce,Annual attrition,Exits/(Headcount/12),pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Workforce,Average rating,Rating/ReviewCount,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Gross payroll,Gross,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Net salary paid,Net,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Total deductions,Deductions,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Employer cost,EmployerCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Overtime pay,OTPay,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Payroll Control,Cost per employee-month,EmployerCost/Headcount,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Scheduled workdays,Scheduled,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Attendance rate,Worked/Scheduled,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Paid leave days,Leave,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Unpaid absence rate,Absence/Scheduled,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Average time to fill,RecruitDays/Recruits,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Attendance and Hiring,Cost per hire,RecruitCost/Recruits,money,Annual sum except LAST_ = December; denominator 0 returns 0

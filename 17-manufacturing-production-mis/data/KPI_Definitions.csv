@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Plant Operations,Production runs,Runs,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Plant Operations,Target units,Target,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Plant Operations,Output units,Output,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Plant Operations,Good units,Good,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Plant Operations,Target attainment,Output/Target,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Plant Operations,OEE,RunMinutes/PlannedMinutes*IdealMinutes/RunMinutes*Good/Output,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Availability,RunMinutes/PlannedMinutes,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Performance,IdealMinutes/RunMinutes,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Quality yield,Good/Output,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Rejected units,Reject,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Reject rate,Reject/Output,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Quality and Efficiency,Downtime hours,DownMinutes/60,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Material consumed kg,MaterialKg,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Material cost,MaterialCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Conversion cost,ConversionCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Cost per good unit,(MaterialCost+ConversionCost)/Good,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Maintenance cost,MaintenanceCost,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Cost and Maintenance,Breakdown events,Breakdowns,count,Annual sum except LAST_ = December; denominator 0 returns 0

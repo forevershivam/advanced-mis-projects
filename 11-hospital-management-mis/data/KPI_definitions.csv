@@ -1,0 +1,22 @@
+Dashboard,KPI,Formula,Number format
+Executive,Patient encounters,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$C$2:$C$49)","#,##0"
+Executive,OPD visits,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$D$2:$D$49)","#,##0"
+Executive,IPD admissions,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$E$2:$E$49)","#,##0"
+Executive,Bed occupancy,"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$H$2:$H$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$I$2:$I$49)),0)",0.0%
+Executive,Net billing (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$P$2:$P$49)","#,##0"
+Executive,Outstanding (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$S$2:$S$49)","#,##0"
+Executive,Collection rate,"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$Q$2:$Q$49)+SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$R$2:$R$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$P$2:$P$49)),0)",0.0%
+Clinical,Average wait (min),"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$F$2:$F$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$C$2:$C$49)),0)",0.0
+Clinical,Average stay (days),"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$G$2:$G$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$E$2:$E$49)),0)",0.0
+Clinical,Lab tests,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$J$2:$J$49)","#,##0"
+Clinical,Lab turnaround (hrs),"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$K$2:$K$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$J$2:$J$49)),0)",0.0
+Clinical,Satisfaction / 5,"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$M$2:$M$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$L$2:$L$49)),0)",0.00
+Clinical,Feedback responses,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$L$2:$L$49)","#,##0"
+Clinical,IPD share,"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$E$2:$E$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$C$2:$C$49)),0)",0.0%
+Revenue,Gross billing (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$N$2:$N$49)","#,##0"
+Revenue,Discounts (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$O$2:$O$49)","#,##0"
+Revenue,Patient receipts (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$Q$2:$Q$49)","#,##0"
+Revenue,Insurer receipts (INR),"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$R$2:$R$49)","#,##0"
+Revenue,Claim rejection rate,"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$U$2:$U$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$T$2:$T$49)),0)",0.0%
+Revenue,Pending claims,"=SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$V$2:$V$49)","#,##0"
+Revenue,Net per encounter (INR),"=IFERROR((SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$P$2:$P$49))/(SUMIF(Monthly!$A$2:$A$49,$B$3,Monthly!$C$2:$C$49)),0)","#,##0"

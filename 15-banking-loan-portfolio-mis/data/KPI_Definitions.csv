@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Lending,Applications in 2025,Applications,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Lending,Approvals in 2025,Approvals,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Lending,Approval rate,Approvals/Applications,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Lending,New loans,NewLoans,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Lending,Disbursements,Disbursed,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Lending,Average disbursement,Disbursed/NewLoans,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Scheduled dues,DueTotal,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Total collections,Collections,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Collection ratio,Collections/DueTotal,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Principal collected,CollectedPrincipal,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Interest collected,CollectedInterest,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,December arrears,LAST_Arrears,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,December outstanding principal,LAST_ClosingPrincipal,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,December active loans,LAST_ActiveLoans,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,December overdue loans,LAST_OverdueLoans,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,December 90+ DPD loans,LAST_DPD90Loans,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,December 90+ DPD exposure,LAST_DPD90Exposure,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Portfolio Risk,90+ DPD exposure ratio,LAST_DPD90Exposure/LAST_ClosingPrincipal,pct,Annual sum except LAST_ = December; denominator 0 returns 0

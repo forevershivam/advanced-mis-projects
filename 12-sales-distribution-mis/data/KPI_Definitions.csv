@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Executive Sales,Net revenue,Net,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Executive Sales,Gross revenue,Gross,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Executive Sales,Gross profit,Net-COGS,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Executive Sales,Gross margin,(Net-COGS)/Net,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Executive Sales,Target attainment,Net/Target,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Executive Sales,Invoice count,Invoices,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Units shipped,Units,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Units returned,ReturnUnits,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Net units,Units-ReturnUnits,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Return rate (units),ReturnUnits/Units,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Discount rate,Discount/Gross,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Distribution,Net value per invoice,Net/Invoices,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Cash collected,Collections,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Outstanding at year end,Net-Collections,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Collection efficiency,Collections/Net,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Fully settled invoices,Paid,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Settlement rate,Paid/Invoices,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Collections,Late receipts,Late,count,Annual sum except LAST_ = December; denominator 0 returns 0

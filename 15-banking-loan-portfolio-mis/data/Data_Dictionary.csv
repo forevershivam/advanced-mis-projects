@@ -1,0 +1,39 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Branches,Branch_ID,str,BR00,Branch ID,24
+Branches,Region,str,North,Region,24
+Branches,Branch_Name,str,Branch 00,Branch Name,24
+Customers,Customer_ID,str,C00000,Customer ID,2000
+Customers,Segment,str,Business,Segment,2000
+Customers,Credit_Score,int,838,Credit Score,2000
+Customers,Monthly_Income_INR,int,188176,Monthly Income INR,2000
+Loan_Products,Product_ID,str,PL,Product ID,5
+Loan_Products,Product_Name,str,Personal,Product Name,5
+Loan_Products,Annual_Rate,float,0.14,Annual Rate,5
+Loan_Products,Term_Months,int,36,Term Months,5
+Applications,Application_ID,str,APP00000,Application ID,2300
+Applications,Customer_ID,str,C00000,Customer ID,2300
+Applications,Branch_ID,str,BR14,Branch ID,2300
+Applications,Product_ID,str,HL,Product ID,2300
+Applications,Application_Date,str,2024-12-15,Application Date,2300
+Applications,Requested_INR,int,460000,Requested INR,2300
+Applications,Decision,str,Approved,Decision,2300
+Loans,Loan_ID,str,L00000,Loan ID,1700
+Loans,Application_ID,str,APP00000,Application ID,1700
+Loans,Origination_Date,str,2024-12-15,Origination Date,1700
+Loans,Disbursed_INR,int,460000,Disbursed INR,1700
+Loans,Annual_Rate,float,0.085,Annual Rate,1700
+Loans,Term_Months,int,180,Term Months,1700
+Repayment_Schedule,Due_ID,str,DUE0000001,Due ID,17020
+Repayment_Schedule,Loan_ID,str,L00000,Loan ID,17020
+Repayment_Schedule,Due_Date,str,2025-01-05,Due Date,17020
+Repayment_Schedule,Principal_Due_INR,float,2555.56,Principal Due INR,17020
+Repayment_Schedule,Interest_Due_INR,float,3258.33,Interest Due INR,17020
+Repayment_Schedule,Total_Due_INR,float,5813.89,Total Due INR,17020
+Repayments,Payment_ID,str,PAY0000001,Payment ID,16439
+Repayments,Due_ID,str,DUE0000001,Due ID,16439
+Repayments,Payment_Date,str,2025-01-07,Payment Date,16439
+Repayments,Principal_Paid_INR,float,2555.56,Principal Paid INR,16439
+Repayments,Interest_Paid_INR,float,3258.33,Interest Paid INR,16439
+Repayments,Total_Paid_INR,float,5813.89,Total Paid INR,16439

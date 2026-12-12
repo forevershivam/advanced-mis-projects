@@ -1,0 +1,241 @@
+﻿SKU,Category,Product_Name,List_Price_INR,Unit_Cost_INR
+SKU0000,Beverages,Beverages Pack 000,387,228.57
+SKU0001,Snacks,Snacks Pack 001,864,487.92
+SKU0002,Personal Care,Personal Care Pack 002,372,252.79
+SKU0003,Home Care,Home Care Pack 003,57,37.36
+SKU0004,Staples,Staples Pack 004,212,130.23
+SKU0005,Dairy,Dairy Pack 005,472,307.41
+SKU0006,Packaged Foods,Packaged Foods Pack 006,578,318.95
+SKU0007,Hygiene,Hygiene Pack 007,442,258.77
+SKU0008,Beverages,Beverages Pack 008,755,542.13
+SKU0009,Snacks,Snacks Pack 009,550,404.43
+SKU0010,Personal Care,Personal Care Pack 010,883,524.08
+SKU0011,Home Care,Home Care Pack 011,255,165.43
+SKU0012,Staples,Staples Pack 012,297,168.01
+SKU0013,Dairy,Dairy Pack 013,794,550.2
+SKU0014,Packaged Foods,Packaged Foods Pack 014,747,481.97
+SKU0015,Hygiene,Hygiene Pack 015,863,691.77
+SKU0016,Beverages,Beverages Pack 016,166,134.15
+SKU0017,Snacks,Snacks Pack 017,882,661.39
+SKU0018,Personal Care,Personal Care Pack 018,127,68.31
+SKU0019,Home Care,Home Care Pack 019,767,558.54
+SKU0020,Staples,Staples Pack 020,134,84.26
+SKU0021,Dairy,Dairy Pack 021,868,568.91
+SKU0022,Packaged Foods,Packaged Foods Pack 022,541,330.47
+SKU0023,Hygiene,Hygiene Pack 023,706,459.88
+SKU0024,Beverages,Beverages Pack 024,38,23.52
+SKU0025,Snacks,Snacks Pack 025,650,513.29
+SKU0026,Personal Care,Personal Care Pack 026,391,254.72
+SKU0027,Home Care,Home Care Pack 027,253,174.02
+SKU0028,Staples,Staples Pack 028,291,173.89
+SKU0029,Dairy,Dairy Pack 029,789,426.37
+SKU0030,Packaged Foods,Packaged Foods Pack 030,373,232.72
+SKU0031,Hygiene,Hygiene Pack 031,708,534.11
+SKU0032,Beverages,Beverages Pack 032,426,294.94
+SKU0033,Snacks,Snacks Pack 033,39,22.35
+SKU0034,Personal Care,Personal Care Pack 034,796,576.74
+SKU0035,Home Care,Home Care Pack 035,85,61.1
+SKU0036,Staples,Staples Pack 036,414,267.87
+SKU0037,Dairy,Dairy Pack 037,698,562.1
+SKU0038,Packaged Foods,Packaged Foods Pack 038,861,592.24
+SKU0039,Hygiene,Hygiene Pack 039,397,209.36
+SKU0040,Beverages,Beverages Pack 040,353,212.26
+SKU0041,Snacks,Snacks Pack 041,739,404.8
+SKU0042,Personal Care,Personal Care Pack 042,544,415.66
+SKU0043,Home Care,Home Care Pack 043,78,43.16
+SKU0044,Staples,Staples Pack 044,898,704.24
+SKU0045,Dairy,Dairy Pack 045,810,497.78
+SKU0046,Packaged Foods,Packaged Foods Pack 046,294,214.06
+SKU0047,Hygiene,Hygiene Pack 047,634,459.91
+SKU0048,Beverages,Beverages Pack 048,227,182.56
+SKU0049,Snacks,Snacks Pack 049,606,335.27
+SKU0050,Personal Care,Personal Care Pack 050,621,390.73
+SKU0051,Home Care,Home Care Pack 051,695,502.48
+SKU0052,Staples,Staples Pack 052,267,174.6
+SKU0053,Dairy,Dairy Pack 053,274,155.93
+SKU0054,Packaged Foods,Packaged Foods Pack 054,441,305.35
+SKU0055,Hygiene,Hygiene Pack 055,587,368.95
+SKU0056,Beverages,Beverages Pack 056,73,51.45
+SKU0057,Snacks,Snacks Pack 057,837,474.97
+SKU0058,Personal Care,Personal Care Pack 058,848,621.52
+SKU0059,Home Care,Home Care Pack 059,593,404.59
+SKU0060,Staples,Staples Pack 060,733,520.94
+SKU0061,Dairy,Dairy Pack 061,45,32.95
+SKU0062,Packaged Foods,Packaged Foods Pack 062,248,153.41
+SKU0063,Hygiene,Hygiene Pack 063,630,425.09
+SKU0064,Beverages,Beverages Pack 064,331,256.32
+SKU0065,Snacks,Snacks Pack 065,270,173.44
+SKU0066,Personal Care,Personal Care Pack 066,436,287.86
+SKU0067,Home Care,Home Care Pack 067,340,236.79
+SKU0068,Staples,Staples Pack 068,661,394.73
+SKU0069,Dairy,Dairy Pack 069,385,209.85
+SKU0070,Packaged Foods,Packaged Foods Pack 070,652,459.64
+SKU0071,Hygiene,Hygiene Pack 071,402,213.23
+SKU0072,Beverages,Beverages Pack 072,401,283.94
+SKU0073,Snacks,Snacks Pack 073,281,156.14
+SKU0074,Personal Care,Personal Care Pack 074,473,331.78
+SKU0075,Home Care,Home Care Pack 075,190,118.96
+SKU0076,Staples,Staples Pack 076,743,419.4
+SKU0077,Dairy,Dairy Pack 077,384,259.58
+SKU0078,Packaged Foods,Packaged Foods Pack 078,106,76.85
+SKU0079,Hygiene,Hygiene Pack 079,463,327.85
+SKU0080,Beverages,Beverages Pack 080,176,110.61
+SKU0081,Snacks,Snacks Pack 081,769,473.61
+SKU0082,Personal Care,Personal Care Pack 082,494,289.51
+SKU0083,Home Care,Home Care Pack 083,165,94.44
+SKU0084,Staples,Staples Pack 084,729,409.32
+SKU0085,Dairy,Dairy Pack 085,667,382.38
+SKU0086,Packaged Foods,Packaged Foods Pack 086,739,581.34
+SKU0087,Hygiene,Hygiene Pack 087,717,401.4
+SKU0088,Beverages,Beverages Pack 088,400,217.57
+SKU0089,Snacks,Snacks Pack 089,184,132.38
+SKU0090,Personal Care,Personal Care Pack 090,33,20.06
+SKU0091,Home Care,Home Care Pack 091,340,242.16
+SKU0092,Staples,Staples Pack 092,776,471.57
+SKU0093,Dairy,Dairy Pack 093,205,146.48
+SKU0094,Packaged Foods,Packaged Foods Pack 094,832,600.15
+SKU0095,Hygiene,Hygiene Pack 095,83,54.16
+SKU0096,Beverages,Beverages Pack 096,578,420.28
+SKU0097,Snacks,Snacks Pack 097,59,45.16
+SKU0098,Personal Care,Personal Care Pack 098,621,330.22
+SKU0099,Home Care,Home Care Pack 099,512,346.58
+SKU0100,Staples,Staples Pack 100,132,86.99
+SKU0101,Dairy,Dairy Pack 101,511,351.48
+SKU0102,Packaged Foods,Packaged Foods Pack 102,227,132.66
+SKU0103,Hygiene,Hygiene Pack 103,117,73.07
+SKU0104,Beverages,Beverages Pack 104,843,555.92
+SKU0105,Snacks,Snacks Pack 105,653,360.37
+SKU0106,Personal Care,Personal Care Pack 106,892,704.71
+SKU0107,Home Care,Home Care Pack 107,512,287.91
+SKU0108,Staples,Staples Pack 108,225,154.63
+SKU0109,Dairy,Dairy Pack 109,437,263.53
+SKU0110,Packaged Foods,Packaged Foods Pack 110,677,442.22
+SKU0111,Hygiene,Hygiene Pack 111,876,544.55
+SKU0112,Beverages,Beverages Pack 112,647,427.18
+SKU0113,Snacks,Snacks Pack 113,611,391.25
+SKU0114,Personal Care,Personal Care Pack 114,195,135.42
+SKU0115,Home Care,Home Care Pack 115,552,383.38
+SKU0116,Staples,Staples Pack 116,431,249.47
+SKU0117,Dairy,Dairy Pack 117,523,323.43
+SKU0118,Packaged Foods,Packaged Foods Pack 118,394,218.63
+SKU0119,Hygiene,Hygiene Pack 119,73,46.19
+SKU0120,Beverages,Beverages Pack 120,499,402.58
+SKU0121,Snacks,Snacks Pack 121,626,397.34
+SKU0122,Personal Care,Personal Care Pack 122,549,427.49
+SKU0123,Home Care,Home Care Pack 123,351,190.08
+SKU0124,Staples,Staples Pack 124,759,562.22
+SKU0125,Dairy,Dairy Pack 125,610,320.13
+SKU0126,Packaged Foods,Packaged Foods Pack 126,546,287.03
+SKU0127,Hygiene,Hygiene Pack 127,124,83.14
+SKU0128,Beverages,Beverages Pack 128,720,520.98
+SKU0129,Snacks,Snacks Pack 129,877,684.56
+SKU0130,Personal Care,Personal Care Pack 130,533,299.68
+SKU0131,Home Care,Home Care Pack 131,785,522.39
+SKU0132,Staples,Staples Pack 132,796,624.9
+SKU0133,Dairy,Dairy Pack 133,676,413.71
+SKU0134,Packaged Foods,Packaged Foods Pack 134,67,53.12
+SKU0135,Hygiene,Hygiene Pack 135,237,136.63
+SKU0136,Beverages,Beverages Pack 136,812,637.38
+SKU0137,Snacks,Snacks Pack 137,413,224.01
+SKU0138,Personal Care,Personal Care Pack 138,541,383.6
+SKU0139,Home Care,Home Care Pack 139,656,411.4
+SKU0140,Staples,Staples Pack 140,549,416.65
+SKU0141,Dairy,Dairy Pack 141,115,61.65
+SKU0142,Packaged Foods,Packaged Foods Pack 142,401,221.3
+SKU0143,Hygiene,Hygiene Pack 143,92,57.54
+SKU0144,Beverages,Beverages Pack 144,307,161.3
+SKU0145,Snacks,Snacks Pack 145,821,518.71
+SKU0146,Personal Care,Personal Care Pack 146,35,18.44
+SKU0147,Home Care,Home Care Pack 147,859,658.68
+SKU0148,Staples,Staples Pack 148,163,98.77
+SKU0149,Dairy,Dairy Pack 149,213,121.46
+SKU0150,Packaged Foods,Packaged Foods Pack 150,477,279.27
+SKU0151,Hygiene,Hygiene Pack 151,763,427.72
+SKU0152,Beverages,Beverages Pack 152,153,119.12
+SKU0153,Snacks,Snacks Pack 153,332,243.83
+SKU0154,Personal Care,Personal Care Pack 154,862,667.86
+SKU0155,Home Care,Home Care Pack 155,338,254.86
+SKU0156,Staples,Staples Pack 156,49,38.59
+SKU0157,Dairy,Dairy Pack 157,203,143.98
+SKU0158,Packaged Foods,Packaged Foods Pack 158,662,387.77
+SKU0159,Hygiene,Hygiene Pack 159,45,34.63
+SKU0160,Beverages,Beverages Pack 160,278,185.21
+SKU0161,Snacks,Snacks Pack 161,34,23.83
+SKU0162,Personal Care,Personal Care Pack 162,84,44.0
+SKU0163,Home Care,Home Care Pack 163,351,266.96
+SKU0164,Staples,Staples Pack 164,453,252.95
+SKU0165,Dairy,Dairy Pack 165,271,148.39
+SKU0166,Packaged Foods,Packaged Foods Pack 166,207,109.81
+SKU0167,Hygiene,Hygiene Pack 167,493,392.15
+SKU0168,Beverages,Beverages Pack 168,791,525.35
+SKU0169,Snacks,Snacks Pack 169,110,65.76
+SKU0170,Personal Care,Personal Care Pack 170,93,67.25
+SKU0171,Home Care,Home Care Pack 171,491,360.52
+SKU0172,Staples,Staples Pack 172,597,366.13
+SKU0173,Dairy,Dairy Pack 173,555,427.28
+SKU0174,Packaged Foods,Packaged Foods Pack 174,112,79.81
+SKU0175,Hygiene,Hygiene Pack 175,153,86.81
+SKU0176,Beverages,Beverages Pack 176,57,31.98
+SKU0177,Snacks,Snacks Pack 177,855,619.03
+SKU0178,Personal Care,Personal Care Pack 178,229,161.66
+SKU0179,Home Care,Home Care Pack 179,856,653.33
+SKU0180,Staples,Staples Pack 180,62,40.64
+SKU0181,Dairy,Dairy Pack 181,525,369.13
+SKU0182,Packaged Foods,Packaged Foods Pack 182,707,529.08
+SKU0183,Hygiene,Hygiene Pack 183,489,279.76
+SKU0184,Beverages,Beverages Pack 184,812,561.77
+SKU0185,Snacks,Snacks Pack 185,258,193.76
+SKU0186,Personal Care,Personal Care Pack 186,831,557.35
+SKU0187,Home Care,Home Care Pack 187,147,87.05
+SKU0188,Staples,Staples Pack 188,285,186.8
+SKU0189,Dairy,Dairy Pack 189,495,289.24
+SKU0190,Packaged Foods,Packaged Foods Pack 190,223,150.49
+SKU0191,Hygiene,Hygiene Pack 191,721,497.97
+SKU0192,Beverages,Beverages Pack 192,685,483.83
+SKU0193,Snacks,Snacks Pack 193,610,359.22
+SKU0194,Personal Care,Personal Care Pack 194,353,231.46
+SKU0195,Home Care,Home Care Pack 195,504,328.91
+SKU0196,Staples,Staples Pack 196,413,271.42
+SKU0197,Dairy,Dairy Pack 197,104,75.66
+SKU0198,Packaged Foods,Packaged Foods Pack 198,508,267.99
+SKU0199,Hygiene,Hygiene Pack 199,79,59.89
+SKU0200,Beverages,Beverages Pack 200,461,358.42
+SKU0201,Snacks,Snacks Pack 201,732,591.92
+SKU0202,Personal Care,Personal Care Pack 202,663,529.08
+SKU0203,Home Care,Home Care Pack 203,361,220.67
+SKU0204,Staples,Staples Pack 204,305,229.27
+SKU0205,Dairy,Dairy Pack 205,480,348.58
+SKU0206,Packaged Foods,Packaged Foods Pack 206,588,423.43
+SKU0207,Hygiene,Hygiene Pack 207,655,517.55
+SKU0208,Beverages,Beverages Pack 208,172,102.11
+SKU0209,Snacks,Snacks Pack 209,52,34.99
+SKU0210,Personal Care,Personal Care Pack 210,876,536.22
+SKU0211,Home Care,Home Care Pack 211,151,113.96
+SKU0212,Staples,Staples Pack 212,321,256.14
+SKU0213,Dairy,Dairy Pack 213,723,450.35
+SKU0214,Packaged Foods,Packaged Foods Pack 214,486,354.8
+SKU0215,Hygiene,Hygiene Pack 215,374,300.55
+SKU0216,Beverages,Beverages Pack 216,737,556.24
+SKU0217,Snacks,Snacks Pack 217,875,469.25
+SKU0218,Personal Care,Personal Care Pack 218,348,212.12
+SKU0219,Home Care,Home Care Pack 219,504,343.58
+SKU0220,Staples,Staples Pack 220,771,576.36
+SKU0221,Dairy,Dairy Pack 221,878,581.83
+SKU0222,Packaged Foods,Packaged Foods Pack 222,196,140.01
+SKU0223,Hygiene,Hygiene Pack 223,561,291.72
+SKU0224,Beverages,Beverages Pack 224,428,295.81
+SKU0225,Snacks,Snacks Pack 225,689,501.13
+SKU0226,Personal Care,Personal Care Pack 226,631,484.64
+SKU0227,Home Care,Home Care Pack 227,636,500.63
+SKU0228,Staples,Staples Pack 228,390,266.35
+SKU0229,Dairy,Dairy Pack 229,893,551.18
+SKU0230,Packaged Foods,Packaged Foods Pack 230,201,134.78
+SKU0231,Hygiene,Hygiene Pack 231,552,357.54
+SKU0232,Beverages,Beverages Pack 232,506,300.53
+SKU0233,Snacks,Snacks Pack 233,50,34.54
+SKU0234,Personal Care,Personal Care Pack 234,868,656.54
+SKU0235,Home Care,Home Care Pack 235,201,136.94
+SKU0236,Staples,Staples Pack 236,869,586.74
+SKU0237,Dairy,Dairy Pack 237,125,73.71
+SKU0238,Packaged Foods,Packaged Foods Pack 238,736,457.06
+SKU0239,Hygiene,Hygiene Pack 239,614,443.1

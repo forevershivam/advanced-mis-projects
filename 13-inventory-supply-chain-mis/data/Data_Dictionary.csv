@@ -1,0 +1,55 @@
+﻿Table,Field,Type,Example,Description,Table_Rows
+Regions,Region,str,North,Region,4
+Regions,Hub,str,Delhi,Hub,4
+Stores,Store_ID,str,ST00,Store ID,12
+Stores,Region,str,North,Region,12
+Stores,Store_Name,str,Electronics Store 00,Store Name,12
+Suppliers,Supplier_ID,str,SUP00,Supplier ID,24
+Suppliers,Supplier_Name,str,Supplier 00,Supplier Name,24
+Suppliers,Lead_Days,int,9,Lead Days,24
+Products,SKU,str,SKU0000,SKU,240
+Products,Category,str,Mobiles,Category,240
+Products,Product_Name,str,Mobiles Model 000,Product Name,240
+Products,Supplier_ID,str,SUP00,Supplier ID,240
+Products,Unit_Cost_INR,int,41350,Unit Cost INR,240
+Products,Retail_Price_INR,float,49620.0,Retail Price INR,240
+Products,Reorder_Point,int,3,Reorder Point,240
+Opening_Stock,Store_ID,str,ST00,Store ID,2880
+Opening_Stock,SKU,str,SKU0000,SKU,2880
+Opening_Stock,Opening_Units,int,12,Opening Units,2880
+Opening_Stock,Unit_Cost_INR,int,41350,Unit Cost INR,2880
+Purchase_Orders,PO_ID,str,PO010000,PO ID,7200
+Purchase_Orders,Order_Date,str,2025-01-04,Order Date,7200
+Purchase_Orders,Store_ID,str,ST08,Store ID,7200
+Purchase_Orders,SKU,str,SKU0172,SKU,7200
+Purchase_Orders,Supplier_ID,str,SUP04,Supplier ID,7200
+Purchase_Orders,Ordered_Units,int,7,Ordered Units,7200
+Purchase_Orders,Unit_Cost_INR,int,23050,Unit Cost INR,7200
+Purchase_Orders,Promised_Lead_Days,int,7,Promised Lead Days,7200
+Goods_Receipts,GRN_ID,str,GRN010000,GRN ID,7200
+Goods_Receipts,PO_ID,str,PO010000,PO ID,7200
+Goods_Receipts,Receipt_Date,str,2025-01-07,Receipt Date,7200
+Goods_Receipts,Received_Units,int,7,Received Units,7200
+Goods_Receipts,Unit_Cost_INR,int,23050,Unit Cost INR,7200
+Goods_Receipts,Actual_Lead_Days,int,3,Actual Lead Days,7200
+Sales,Sale_ID,str,SALE010000,Sale ID,8922
+Sales,Sale_Date,str,2025-01-29,Sale Date,8922
+Sales,Store_ID,str,ST01,Store ID,8922
+Sales,SKU,str,SKU0001,SKU,8922
+Sales,Units,int,5,Units,8922
+Sales,Unit_Price_INR,float,20760.0,Unit Price INR,8922
+Sales,Revenue_INR,float,103800.0,Revenue INR,8922
+Sales,COGS_INR,int,86500,COGS INR,8922
+Adjustments,Adjustment_ID,str,ADJ010000,Adjustment ID,893
+Adjustments,Date,str,2025-01-31,Date,893
+Adjustments,Store_ID,str,ST09,Store ID,893
+Adjustments,SKU,str,SKU0226,SKU,893
+Adjustments,Lost_Units,int,1,Lost Units,893
+Adjustments,Loss_Cost_INR,int,16850,Loss Cost INR,893
+Adjustments,Reason,str,Damage,Reason,893
+Stock_Audit,Store_ID,str,ST00,Store ID,2880
+Stock_Audit,SKU,str,SKU0000,SKU,2880
+Stock_Audit,Audit_Date,str,2025-12-31,Audit Date,2880
+Stock_Audit,Book_Units,int,45,Book Units,2880
+Stock_Audit,Physical_Units,int,45,Physical Units,2880
+Stock_Audit,Variance_Units,int,0,Variance Units,2880

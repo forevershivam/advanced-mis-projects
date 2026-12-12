@@ -1,0 +1,6 @@
+﻿Product_ID,Product_Name,Annual_Rate,Term_Months
+PL,Personal,0.14,36
+AU,Auto,0.105,48
+ED,Education,0.115,60
+BL,Business,0.16,36
+HL,Home,0.085,180

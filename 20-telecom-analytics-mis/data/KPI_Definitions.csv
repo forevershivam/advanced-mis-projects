@@ -1,0 +1,19 @@
+﻿Dashboard,KPI,Formula,Format,Aggregation rule
+Subscriber Performance,December active billing subscribers,LAST_Active,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Subscriber Performance,Average monthly billing subscribers,Active/12,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Subscriber Performance,New subscribers,Adds,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Subscriber Performance,Churned subscribers,Churn,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Subscriber Performance,Annual churn vs average base,Churn/(Active/12),pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Subscriber Performance,ARPU per subscriber-month,Billed/Active,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Billed revenue,Billed,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Base plan revenue,Base,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Data overage revenue,Overage,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Payments received,Paid,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Collection efficiency,Paid/Billed,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Revenue and Collections,Unpaid billed amount,Billed-Paid,money,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Data usage GB,DataGB,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Voice minutes,VoiceMinutes,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Support tickets,Tickets,count,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Resolution rate,Resolved/Tickets,pct,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Mean resolution hours,ResolutionHours/Resolved,ratio,Annual sum except LAST_ = December; denominator 0 returns 0
+Service and Network,Network availability,1-DownMinutes/SiteMinutes,pct,Annual sum except LAST_ = December; denominator 0 returns 0
